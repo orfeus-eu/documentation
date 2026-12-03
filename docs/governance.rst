@@ -18,7 +18,7 @@ The ORFEUS GEP is available here: https://polybox.ethz.ch/index.php/s/7nEtHoLiz7
 * Prof. G. Hillers (Finland, Uni. Helsinki)
 * Dr. C. Satriano (France, CNRS-IPGP)
 * Prof. F. Tilmann (Vice-Chair, Germany, GFZ)
-* Dr. A. Michelini (Italy, INGV)
+* Dr. L. Margheriti (Italy, INGV)
 * Dr. E. Ruigrok (Netherlands, KNMI)
 * Prof. L. Ottemöller (Norway, NNSN)
 * Dr. F. Carrilho (Portugal, IPMA)
