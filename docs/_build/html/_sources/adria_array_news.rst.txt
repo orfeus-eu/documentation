@@ -7,13 +7,15 @@ Important
 Upcoming events
 ---------------
  
-- AdriaArray splinter meeting `SPM59 <https://webforms.copernicus.org/EGU26/splinter-meetings>`_ will be organized during EGU GA26, Vienna, Austria. Thu, 07 May, 19:00–20:00 CEST, Room 2.83.
+-  8th AdriaArray Workshop which will take place in Prague 2-5 March 2027. `Registration <https://forms.gle/9mPqU18bnaJCCn348>`_ deadline is 15 January 2027. More info `here <https://www.ada27.eu/>`_.
 
 	
 Old news
 -----------
 
 
+	- AdriaArray splinter meeting `SPM59 <https://webforms.copernicus.org/EGU26/splinter-meetings>`_ was organized during EGU GA26, Vienna, Austria. 
+	
 	- 7th AdriaArray workshop was held in Sopron, Hungary, 17 - 20 March 2026, in the University of Sopron (Ligneum building) and the building of the HUN-REN Institute of Earth Physics and Space Science (HUN-REN EPSS). All the information is available at a dedicated `webpage <https://adriaarrayws2026.epss.hu/>`_. 
 
 	- 6th international workshop on AdriaArray was held in San Servolo (Venice lagoon), Italy, on 11 – 14 March, 2025. The `program <https://github.com/PetrColinSky/AdriaArray/blob/master/SanServolo2025/program.pdf>`_ of the workshop.
